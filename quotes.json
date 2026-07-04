@@ -1,0 +1,2748 @@
+[
+  {
+    "id": 1,
+    "quote": "Yeah, well, you know, that's just, like, your opinion, man.",
+    "title": "The Big Lebowski",
+    "year": 1998,
+    "vibe": "Stoner absurdism",
+    "genres": [
+      "Comedy",
+      "Crime"
+    ]
+  },
+  {
+    "id": 2,
+    "quote": "The Dude abides.",
+    "title": "The Big Lebowski",
+    "year": 1998,
+    "vibe": "Stoner absurdism",
+    "genres": [
+      "Comedy",
+      "Crime"
+    ]
+  },
+  {
+    "id": 3,
+    "quote": "If you could go ahead and do that, that'd be great.",
+    "title": "Office Space",
+    "year": 1999,
+    "vibe": "Corporate satire",
+    "genres": [
+      "Comedy"
+    ]
+  },
+  {
+    "id": 4,
+    "quote": "Looks like somebody's got a case of the Mondays.",
+    "title": "Office Space",
+    "year": 1999,
+    "vibe": "Corporate satire",
+    "genres": [
+      "Comedy"
+    ]
+  },
+  {
+    "id": 5,
+    "quote": "Inconceivable!",
+    "title": "The Princess Bride",
+    "year": 1987,
+    "vibe": "Meta-fairytale humor",
+    "genres": [
+      "Fantasy",
+      "Comedy"
+    ]
+  },
+  {
+    "id": 6,
+    "quote": "You keep using that word; I do not think it means what you think it means.",
+    "title": "The Princess Bride",
+    "year": 1987,
+    "vibe": "Meta-fairytale humor",
+    "genres": [
+      "Fantasy",
+      "Comedy"
+    ]
+  },
+  {
+    "id": 7,
+    "quote": "These go to eleven.",
+    "title": "This Is Spinal Tap",
+    "year": 1984,
+    "vibe": "Dry absurdism",
+    "genres": [
+      "Mockumentary"
+    ]
+  },
+  {
+    "id": 8,
+    "quote": "There's a fine line between stupid and clever.",
+    "title": "This Is Spinal Tap",
+    "year": 1984,
+    "vibe": "Dry absurdism",
+    "genres": [
+      "Mockumentary"
+    ]
+  },
+  {
+    "id": 9,
+    "quote": "Hail to the king, baby.",
+    "title": "Army of Darkness",
+    "year": 1992,
+    "vibe": "Campy horror",
+    "genres": [
+      "Horror",
+      "Comedy"
+    ]
+  },
+  {
+    "id": 10,
+    "quote": "Good. Bad. I'm the guy with the gun.",
+    "title": "Army of Darkness",
+    "year": 1992,
+    "vibe": "Campy horror",
+    "genres": [
+      "Horror",
+      "Comedy"
+    ]
+  },
+  {
+    "id": 11,
+    "quote": "Ordinary people\u2026 I hate 'em.",
+    "title": "Repo Man",
+    "year": 1984,
+    "vibe": "Anti-establishment weirdness",
+    "genres": [
+      "Sci-Fi",
+      "Punk"
+    ]
+  },
+  {
+    "id": 12,
+    "quote": "The more you drive, the less intelligent you are.",
+    "title": "Repo Man",
+    "year": 1984,
+    "vibe": "Anti-establishment weirdness",
+    "genres": [
+      "Sci-Fi",
+      "Punk"
+    ]
+  },
+  {
+    "id": 13,
+    "quote": "What's your damage?",
+    "title": "Heathers",
+    "year": 1989,
+    "vibe": "Teen nihilism",
+    "genres": [
+      "Dark Comedy"
+    ]
+  },
+  {
+    "id": 14,
+    "quote": "Chaos is what killed the dinosaurs, darling.",
+    "title": "Heathers",
+    "year": 1989,
+    "vibe": "Teen nihilism",
+    "genres": [
+      "Dark Comedy"
+    ]
+  },
+  {
+    "id": 15,
+    "quote": "Quite an experience to live in fear, isn't it?",
+    "title": "Blade Runner",
+    "year": 1982,
+    "vibe": "Cyberpunk melancholy",
+    "genres": [
+      "Sci-Fi",
+      "Noir"
+    ]
+  },
+  {
+    "id": 16,
+    "quote": "I've seen things you people wouldn't believe...",
+    "title": "Blade Runner",
+    "year": 1982,
+    "vibe": "Cyberpunk melancholy",
+    "genres": [
+      "Sci-Fi",
+      "Noir"
+    ]
+  },
+  {
+    "id": 17,
+    "quote": "Why are you wearing that stupid man suit?",
+    "title": "Donnie Darko",
+    "year": 2001,
+    "vibe": "Surreal existentialism",
+    "genres": [
+      "Sci-Fi",
+      "Psychological"
+    ]
+  },
+  {
+    "id": 18,
+    "quote": "Every living creature on Earth dies alone.",
+    "title": "Donnie Darko",
+    "year": 2001,
+    "vibe": "Surreal existentialism",
+    "genres": [
+      "Sci-Fi",
+      "Psychological"
+    ]
+  },
+  {
+    "id": 19,
+    "quote": "It's just a flesh wound.",
+    "title": "Monty Python and the Holy Grail",
+    "year": 1975,
+    "vibe": "Absurd British satire",
+    "genres": [
+      "Comedy"
+    ]
+  },
+  {
+    "id": 20,
+    "quote": "I fart in your general direction.",
+    "title": "Monty Python and the Holy Grail",
+    "year": 1975,
+    "vibe": "Absurd British satire",
+    "genres": [
+      "Comedy"
+    ]
+  },
+  {
+    "id": 21,
+    "quote": "The things you own end up owning you.",
+    "title": "Fight Club",
+    "year": 1999,
+    "vibe": "Anti-consumerist chaos",
+    "genres": [
+      "Drama"
+    ]
+  },
+  {
+    "id": 22,
+    "quote": "I am Jack's complete lack of surprise.",
+    "title": "Fight Club",
+    "year": 1999,
+    "vibe": "Anti-consumerist chaos",
+    "genres": [
+      "Drama"
+    ]
+  },
+  {
+    "id": 23,
+    "quote": "I'm trying real hard to be the shepherd.",
+    "title": "Pulp Fiction",
+    "year": 1994,
+    "vibe": "Nonlinear cool",
+    "genres": [
+      "Crime"
+    ]
+  },
+  {
+    "id": 24,
+    "quote": "Say 'what' again.",
+    "title": "Pulp Fiction",
+    "year": 1994,
+    "vibe": "Nonlinear cool",
+    "genres": [
+      "Crime"
+    ]
+  },
+  {
+    "id": 25,
+    "quote": "Are you gonna bark all day, little doggie?",
+    "title": "Reservoir Dogs",
+    "year": 1992,
+    "vibe": "Violent minimalism",
+    "genres": [
+      "Crime"
+    ]
+  },
+  {
+    "id": 26,
+    "quote": "Let's go to work.",
+    "title": "Reservoir Dogs",
+    "year": 1992,
+    "vibe": "Violent minimalism",
+    "genres": [
+      "Crime"
+    ]
+  },
+  {
+    "id": 27,
+    "quote": "I'm not even supposed to be here today!",
+    "title": "Clerks",
+    "year": 1994,
+    "vibe": "Slacker philosophy",
+    "genres": [
+      "Comedy"
+    ]
+  },
+  {
+    "id": 28,
+    "quote": "Bunch of savages in this town.",
+    "title": "Clerks",
+    "year": 1994,
+    "vibe": "Slacker philosophy",
+    "genres": [
+      "Comedy"
+    ]
+  },
+  {
+    "id": 29,
+    "quote": "That kid is back on the escalator again!",
+    "title": "Mallrats",
+    "year": 1995,
+    "vibe": "Comic-book slacker chaos",
+    "genres": [
+      "Comedy"
+    ]
+  },
+  {
+    "id": 30,
+    "quote": "Fly, fatass, fly!",
+    "title": "Mallrats",
+    "year": 1995,
+    "vibe": "Comic-book slacker chaos",
+    "genres": [
+      "Comedy"
+    ]
+  },
+  {
+    "id": 31,
+    "quote": "You're tearing me apart, Lisa!",
+    "title": "The Room",
+    "year": 2003,
+    "vibe": "So-bad-it's-cult",
+    "genres": [
+      "Drama"
+    ]
+  },
+  {
+    "id": 32,
+    "quote": "Oh hi, Mark.",
+    "title": "The Room",
+    "year": 2003,
+    "vibe": "So-bad-it's-cult",
+    "genres": [
+      "Drama"
+    ]
+  },
+  {
+    "id": 33,
+    "quote": "Gosh!",
+    "title": "Napoleon Dynamite",
+    "year": 2004,
+    "vibe": "Awkward deadpan",
+    "genres": [
+      "Comedy"
+    ]
+  },
+  {
+    "id": 34,
+    "quote": "Vote for Pedro.",
+    "title": "Napoleon Dynamite",
+    "year": 2004,
+    "vibe": "Awkward deadpan",
+    "genres": [
+      "Comedy"
+    ]
+  },
+  {
+    "id": 35,
+    "quote": "You can't sit with us!",
+    "title": "Mean Girls",
+    "year": 2004,
+    "vibe": "Teen snark",
+    "genres": [
+      "Comedy"
+    ]
+  },
+  {
+    "id": 36,
+    "quote": "That's so fetch.",
+    "title": "Mean Girls",
+    "year": 2004,
+    "vibe": "Teen snark",
+    "genres": [
+      "Comedy"
+    ]
+  },
+  {
+    "id": 37,
+    "quote": "Warriors, come out to play!",
+    "title": "The Warriors",
+    "year": 1979,
+    "vibe": "Urban mythmaking",
+    "genres": [
+      "Action"
+    ]
+  },
+  {
+    "id": 38,
+    "quote": "Can you dig it?",
+    "title": "The Warriors",
+    "year": 1979,
+    "vibe": "Urban mythmaking",
+    "genres": [
+      "Action"
+    ]
+  },
+  {
+    "id": 39,
+    "quote": "Say hello to my little friend!",
+    "title": "Scarface",
+    "year": 1983,
+    "vibe": "Coked-up excess",
+    "genres": [
+      "Crime"
+    ]
+  },
+  {
+    "id": 40,
+    "quote": "The world is yours.",
+    "title": "Scarface",
+    "year": 1983,
+    "vibe": "Coked-up excess",
+    "genres": [
+      "Crime"
+    ]
+  },
+  {
+    "id": 41,
+    "quote": "Tetsuo!",
+    "title": "Akira",
+    "year": 1988,
+    "vibe": "Cyberpunk revolution",
+    "genres": [
+      "Anime",
+      "Sci-Fi"
+    ]
+  },
+  {
+    "id": 42,
+    "quote": "What\u2019s wrong? Scared?",
+    "title": "Akira",
+    "year": 1988,
+    "vibe": "Cyberpunk revolution",
+    "genres": [
+      "Anime",
+      "Sci-Fi"
+    ]
+  },
+  {
+    "id": 43,
+    "quote": "Laugh and the world laughs with you.",
+    "title": "Oldboy",
+    "year": 2003,
+    "vibe": "Vengeance surrealism",
+    "genres": [
+      "Thriller"
+    ]
+  },
+  {
+    "id": 44,
+    "quote": "Be it a rock or a grain of sand\u2026",
+    "title": "Oldboy",
+    "year": 2003,
+    "vibe": "Vengeance surrealism",
+    "genres": [
+      "Thriller"
+    ]
+  },
+  {
+    "id": 45,
+    "quote": "You are sick!",
+    "title": "Eraserhead",
+    "year": 1977,
+    "vibe": "Nightmare surrealism",
+    "genres": [
+      "Horror"
+    ]
+  },
+  {
+    "id": 46,
+    "quote": "I am very confused.",
+    "title": "Eraserhead",
+    "year": 1977,
+    "vibe": "Nightmare surrealism",
+    "genres": [
+      "Horror"
+    ]
+  },
+  {
+    "id": 47,
+    "quote": "We're all in it together.",
+    "title": "Brazil",
+    "year": 1985,
+    "vibe": "Dystopian satire",
+    "genres": [
+      "Sci-Fi"
+    ]
+  },
+  {
+    "id": 48,
+    "quote": "This is your receipt for your husband.",
+    "title": "Brazil",
+    "year": 1985,
+    "vibe": "Dystopian satire",
+    "genres": [
+      "Sci-Fi"
+    ]
+  },
+  {
+    "id": 49,
+    "quote": "I'm here to chew bubblegum and kick ass... and I'm all out of bubblegum.",
+    "title": "They Live",
+    "year": 1988,
+    "vibe": "Anti-capitalist camp",
+    "genres": [
+      "Sci-Fi"
+    ]
+  },
+  {
+    "id": 50,
+    "quote": "You look like your head fell in the cheese dip.",
+    "title": "They Live",
+    "year": 1988,
+    "vibe": "Anti-capitalist camp",
+    "genres": [
+      "Sci-Fi"
+    ]
+  },
+  {
+    "id": 51,
+    "quote": "A hero with a mop!",
+    "title": "The Toxic Avenger",
+    "year": 1984,
+    "vibe": "Trash-cinema chaos",
+    "genres": [
+      "Horror",
+      "Comedy"
+    ]
+  },
+  {
+    "id": 52,
+    "quote": "I always wanted to be a superhero.",
+    "title": "The Toxic Avenger",
+    "year": 1984,
+    "vibe": "Trash-cinema chaos",
+    "genres": [
+      "Horror",
+      "Comedy"
+    ]
+  },
+  {
+    "id": 53,
+    "quote": "It can't rain all the time.",
+    "title": "The Crow",
+    "year": 1994,
+    "vibe": "Goth revenge",
+    "genres": [
+      "Fantasy"
+    ]
+  },
+  {
+    "id": 54,
+    "quote": "Victims\u2026 aren't we all?",
+    "title": "The Crow",
+    "year": 1994,
+    "vibe": "Goth revenge",
+    "genres": [
+      "Fantasy"
+    ]
+  },
+  {
+    "id": 55,
+    "quote": "You have no power over me.",
+    "title": "Labyrinth",
+    "year": 1986,
+    "vibe": "Puppetry fever dream",
+    "genres": [
+      "Fantasy"
+    ]
+  },
+  {
+    "id": 56,
+    "quote": "It's a piece of cake.",
+    "title": "Labyrinth",
+    "year": 1986,
+    "vibe": "Puppetry fever dream",
+    "genres": [
+      "Fantasy"
+    ]
+  },
+  {
+    "id": 57,
+    "quote": "Sleep\u2026 now.",
+    "title": "Dark City",
+    "year": 1998,
+    "vibe": "Noir surrealism",
+    "genres": [
+      "Sci-Fi"
+    ]
+  },
+  {
+    "id": 58,
+    "quote": "You\u2019re not who you think you are.",
+    "title": "Dark City",
+    "year": 1998,
+    "vibe": "Noir surrealism",
+    "genres": [
+      "Sci-Fi"
+    ]
+  },
+  {
+    "id": 59,
+    "quote": "Big bada boom.",
+    "title": "The Fifth Element",
+    "year": 1997,
+    "vibe": "Colorful space-opera chaos",
+    "genres": [
+      "Sci-Fi"
+    ]
+  },
+  {
+    "id": 60,
+    "quote": "Multi-pass.",
+    "title": "The Fifth Element",
+    "year": 1997,
+    "vibe": "Colorful space-opera chaos",
+    "genres": [
+      "Sci-Fi"
+    ]
+  },
+  {
+    "id": 61,
+    "quote": "We can't stop here, this is bat country.",
+    "title": "Fear and Loathing in Las Vegas",
+    "year": 1998,
+    "vibe": "Psychedelic chaos",
+    "genres": [
+      "Comedy",
+      "Drama"
+    ]
+  },
+  {
+    "id": 62,
+    "quote": "Too weird to live, too rare to die.",
+    "title": "Fear and Loathing in Las Vegas",
+    "year": 1998,
+    "vibe": "Psychedelic chaos",
+    "genres": [
+      "Comedy",
+      "Drama"
+    ]
+  },
+  {
+    "id": 63,
+    "quote": "Choose life.",
+    "title": "Trainspotting",
+    "year": 1996,
+    "vibe": "Heroin realism",
+    "genres": [
+      "Drama"
+    ]
+  },
+  {
+    "id": 64,
+    "quote": "I chose not to choose life.",
+    "title": "Trainspotting",
+    "year": 1996,
+    "vibe": "Heroin realism",
+    "genres": [
+      "Drama"
+    ]
+  },
+  {
+    "id": 65,
+    "quote": "We\u2019re sort of like 7-Eleven.",
+    "title": "The Boondock Saints",
+    "year": 1999,
+    "vibe": "Vigilante myth",
+    "genres": [
+      "Crime"
+    ]
+  },
+  {
+    "id": 66,
+    "quote": "And shepherds we shall be.",
+    "title": "The Boondock Saints",
+    "year": 1999,
+    "vibe": "Vigilante myth",
+    "genres": [
+      "Crime"
+    ]
+  },
+  {
+    "id": 67,
+    "quote": "I have to return some videotapes.",
+    "title": "American Psycho",
+    "year": 2000,
+    "vibe": "Yuppie horror",
+    "genres": [
+      "Thriller"
+    ]
+  },
+  {
+    "id": 68,
+    "quote": "Do you like Huey Lewis and the News?",
+    "title": "American Psycho",
+    "year": 2000,
+    "vibe": "Yuppie horror",
+    "genres": [
+      "Thriller"
+    ]
+  },
+  {
+    "id": 69,
+    "quote": "We're all pretty bizarre.",
+    "title": "The Breakfast Club",
+    "year": 1985,
+    "vibe": "Teen archetypes",
+    "genres": [
+      "Drama"
+    ]
+  },
+  {
+    "id": 70,
+    "quote": "Does that answer your question?",
+    "title": "The Breakfast Club",
+    "year": 1985,
+    "vibe": "Teen archetypes",
+    "genres": [
+      "Drama"
+    ]
+  },
+  {
+    "id": 71,
+    "quote": "Life moves pretty fast.",
+    "title": "Ferris Bueller's Day Off",
+    "year": 1986,
+    "vibe": "Slacker fantasy",
+    "genres": [
+      "Comedy"
+    ]
+  },
+  {
+    "id": 72,
+    "quote": "If you don't stop and look around once in a while, you could miss it.",
+    "title": "Ferris Bueller's Day Off",
+    "year": 1986,
+    "vibe": "Slacker fantasy",
+    "genres": [
+      "Comedy"
+    ]
+  },
+  {
+    "id": 73,
+    "quote": "Goonies never say die.",
+    "title": "The Goonies",
+    "year": 1985,
+    "vibe": "Kid treasure hunt",
+    "genres": [
+      "Adventure"
+    ]
+  },
+  {
+    "id": 74,
+    "quote": "Hey, you guys!",
+    "title": "The Goonies",
+    "year": 1985,
+    "vibe": "Kid treasure hunt",
+    "genres": [
+      "Adventure"
+    ]
+  },
+  {
+    "id": 75,
+    "quote": "It's all in the reflexes.",
+    "title": "Big Trouble in Little China",
+    "year": 1986,
+    "vibe": "Campy martial fantasy",
+    "genres": [
+      "Action",
+      "Fantasy"
+    ]
+  },
+  {
+    "id": 76,
+    "quote": "We really shook the pillars of heaven, didn't we?",
+    "title": "Big Trouble in Little China",
+    "year": 1986,
+    "vibe": "Campy martial fantasy",
+    "genres": [
+      "Action",
+      "Fantasy"
+    ]
+  },
+  {
+    "id": 77,
+    "quote": "Have you paid your dues?",
+    "title": "Big Trouble in Little China",
+    "year": 1986,
+    "vibe": "Campy martial fantasy",
+    "genres": [
+      "Action",
+      "Fantasy"
+    ]
+  },
+  {
+    "id": 78,
+    "quote": "Yes sir, the check is in the mail.",
+    "title": "Big Trouble in Little China",
+    "year": 1986,
+    "vibe": "Campy martial fantasy",
+    "genres": [
+      "Action",
+      "Fantasy"
+    ]
+  },
+  {
+    "id": 79,
+    "quote": "Call me Snake.",
+    "title": "Escape from New York",
+    "year": 1981,
+    "vibe": "Dystopian cool",
+    "genres": [
+      "Action",
+      "Sci-Fi"
+    ]
+  },
+  {
+    "id": 80,
+    "quote": "I\u2019m going in.",
+    "title": "Escape from New York",
+    "year": 1981,
+    "vibe": "Dystopian cool",
+    "genres": [
+      "Action",
+      "Sci-Fi"
+    ]
+  },
+  {
+    "id": 81,
+    "quote": "You've got to be fucking kidding.",
+    "title": "The Thing",
+    "year": 1982,
+    "vibe": "Paranoia horror",
+    "genres": [
+      "Horror",
+      "Sci-Fi"
+    ]
+  },
+  {
+    "id": 82,
+    "quote": "Nobody trusts anybody anymore.",
+    "title": "The Thing",
+    "year": 1982,
+    "vibe": "Paranoia horror",
+    "genres": [
+      "Horror",
+      "Sci-Fi"
+    ]
+  },
+  {
+    "id": 83,
+    "quote": "Groovy.",
+    "title": "Evil Dead II",
+    "year": 1987,
+    "vibe": "Splatter slapstick",
+    "genres": [
+      "Horror",
+      "Comedy"
+    ]
+  },
+  {
+    "id": 84,
+    "quote": "Swallow this.",
+    "title": "Evil Dead II",
+    "year": 1987,
+    "vibe": "Splatter slapstick",
+    "genres": [
+      "Horror",
+      "Comedy"
+    ]
+  },
+  {
+    "id": 85,
+    "quote": "You've got red on you.",
+    "title": "Shaun of the Dead",
+    "year": 2004,
+    "vibe": "Rom-zom-com",
+    "genres": [
+      "Horror",
+      "Comedy"
+    ]
+  },
+  {
+    "id": 86,
+    "quote": "Go to the Winchester, have a nice cold pint.",
+    "title": "Shaun of the Dead",
+    "year": 2004,
+    "vibe": "Rom-zom-com",
+    "genres": [
+      "Horror",
+      "Comedy"
+    ]
+  },
+  {
+    "id": 87,
+    "quote": "The greater good.",
+    "title": "Hot Fuzz",
+    "year": 2007,
+    "vibe": "Action pastiche",
+    "genres": [
+      "Action",
+      "Comedy"
+    ]
+  },
+  {
+    "id": 88,
+    "quote": "Shit just got real.",
+    "title": "Hot Fuzz",
+    "year": 2007,
+    "vibe": "Action pastiche",
+    "genres": [
+      "Action",
+      "Comedy"
+    ]
+  },
+  {
+    "id": 89,
+    "quote": "I'm in lesbians with you.",
+    "title": "Scott Pilgrim vs. the World",
+    "year": 2010,
+    "vibe": "Indie game romance",
+    "genres": [
+      "Comedy"
+    ]
+  },
+  {
+    "id": 90,
+    "quote": "Bread makes you fat?",
+    "title": "Scott Pilgrim vs. the World",
+    "year": 2010,
+    "vibe": "Indie game romance",
+    "genres": [
+      "Comedy"
+    ]
+  },
+  {
+    "id": 91,
+    "quote": "Never give up, never surrender.",
+    "title": "Galaxy Quest",
+    "year": 1999,
+    "vibe": "Meta space spoof",
+    "genres": [
+      "Sci-Fi",
+      "Comedy"
+    ]
+  },
+  {
+    "id": 92,
+    "quote": "By Grabthar's hammer...",
+    "title": "Galaxy Quest",
+    "year": 1999,
+    "vibe": "Meta space spoof",
+    "genres": [
+      "Sci-Fi",
+      "Comedy"
+    ]
+  },
+  {
+    "id": 93,
+    "quote": "It's just a jump to the left.",
+    "title": "The Rocky Horror Picture Show",
+    "year": 1975,
+    "vibe": "Camp glam",
+    "genres": [
+      "Musical",
+      "Comedy"
+    ]
+  },
+  {
+    "id": 94,
+    "quote": "Don't dream it, be it.",
+    "title": "The Rocky Horror Picture Show",
+    "year": 1975,
+    "vibe": "Camp glam",
+    "genres": [
+      "Musical",
+      "Comedy"
+    ]
+  },
+  {
+    "id": 95,
+    "quote": "We\u2019ve gone on holiday by mistake.",
+    "title": "Withnail & I",
+    "year": 1987,
+    "vibe": "Alcoholic despair",
+    "genres": [
+      "Comedy"
+    ]
+  },
+  {
+    "id": 96,
+    "quote": "I demand to have some booze.",
+    "title": "Withnail & I",
+    "year": 1987,
+    "vibe": "Alcoholic despair",
+    "genres": [
+      "Comedy"
+    ]
+  },
+  {
+    "id": 97,
+    "quote": "Sleep all day, party all night.",
+    "title": "The Lost Boys",
+    "year": 1987,
+    "vibe": "Vampire cool",
+    "genres": [
+      "Horror"
+    ]
+  },
+  {
+    "id": 98,
+    "quote": "Never grow old, never die.",
+    "title": "The Lost Boys",
+    "year": 1987,
+    "vibe": "Vampire cool",
+    "genres": [
+      "Horror"
+    ]
+  },
+  {
+    "id": 99,
+    "quote": "Talk hard.",
+    "title": "Pump Up the Volume",
+    "year": 1990,
+    "vibe": "Pirate radio angst",
+    "genres": [
+      "Drama"
+    ]
+  },
+  {
+    "id": 100,
+    "quote": "Steal the air.",
+    "title": "Pump Up the Volume",
+    "year": 1990,
+    "vibe": "Pirate radio angst",
+    "genres": [
+      "Drama"
+    ]
+  },
+  {
+    "id": 101,
+    "quote": "Hack the planet!",
+    "title": "Hackers",
+    "year": 1995,
+    "vibe": "90s cyber-style",
+    "genres": [
+      "Crime"
+    ]
+  },
+  {
+    "id": 102,
+    "quote": "Mess with the best, die like the rest.",
+    "title": "Hackers",
+    "year": 1995,
+    "vibe": "90s cyber-style",
+    "genres": [
+      "Crime"
+    ]
+  },
+  {
+    "id": 103,
+    "quote": "When you stare into the sun, you go blind.",
+    "title": "Pi",
+    "year": 1998,
+    "vibe": "Math paranoia",
+    "genres": [
+      "Thriller"
+    ]
+  },
+  {
+    "id": 104,
+    "quote": "Numbers are everywhere.",
+    "title": "Pi",
+    "year": 1998,
+    "vibe": "Math paranoia",
+    "genres": [
+      "Thriller"
+    ]
+  },
+  {
+    "id": 105,
+    "quote": "Remember Sammy Jankis.",
+    "title": "Memento",
+    "year": 2000,
+    "vibe": "Fragmented memory",
+    "genres": [
+      "Thriller"
+    ]
+  },
+  {
+    "id": 106,
+    "quote": "I can't remember to forget you.",
+    "title": "Memento",
+    "year": 2000,
+    "vibe": "Fragmented memory",
+    "genres": [
+      "Thriller"
+    ]
+  },
+  {
+    "id": 107,
+    "quote": "I'm right on top of that, Rose!",
+    "title": "Don\u2019t Tell Mom the Babysitter\u2019s Dead",
+    "year": 1991,
+    "vibe": "Slacker responsibility",
+    "genres": [
+      "Comedy"
+    ]
+  },
+  {
+    "id": 108,
+    "quote": "The dishes are done, man!",
+    "title": "Don\u2019t Tell Mom the Babysitter\u2019s Dead",
+    "year": 1991,
+    "vibe": "Slacker responsibility",
+    "genres": [
+      "Comedy"
+    ]
+  },
+  {
+    "id": 109,
+    "quote": "We're on a mission from God.",
+    "title": "The Blues Brothers",
+    "year": 1980,
+    "vibe": "Mission from God",
+    "genres": [
+      "Musical",
+      "Comedy"
+    ]
+  },
+  {
+    "id": 110,
+    "quote": "Four fried chickens and a Coke.",
+    "title": "The Blues Brothers",
+    "year": 1980,
+    "vibe": "Mission from God",
+    "genres": [
+      "Musical",
+      "Comedy"
+    ]
+  },
+  {
+    "id": 111,
+    "quote": "Today we\u2019re teaching poodles how to fly.",
+    "title": "UHF",
+    "year": 1989,
+    "vibe": "Weird Al chaos",
+    "genres": [
+      "Comedy"
+    ]
+  },
+  {
+    "id": 112,
+    "quote": "You get to drink from the fire hose!",
+    "title": "UHF",
+    "year": 1989,
+    "vibe": "Weird Al chaos",
+    "genres": [
+      "Comedy"
+    ]
+  },
+  {
+    "id": 113,
+    "quote": "I did nothing, and it was everything I thought it could be.",
+    "title": "Office Space",
+    "year": 1999,
+    "vibe": "Cubicle rebellion",
+    "genres": [
+      "Comedy"
+    ]
+  },
+  {
+    "id": 114,
+    "quote": "PC Load Letter? What the fuck does that mean?",
+    "title": "Office Space",
+    "year": 1999,
+    "vibe": "Cubicle rebellion",
+    "genres": [
+      "Comedy"
+    ]
+  },
+  {
+    "id": 115,
+    "quote": "Welcome to Costco, I love you.",
+    "title": "Idiocracy",
+    "year": 2006,
+    "vibe": "Dumb future satire",
+    "genres": [
+      "Comedy"
+    ]
+  },
+  {
+    "id": 116,
+    "quote": "It\u2019s got electrolytes.",
+    "title": "Idiocracy",
+    "year": 2006,
+    "vibe": "Dumb future satire",
+    "genres": [
+      "Comedy"
+    ]
+  },
+  {
+    "id": 117,
+    "quote": "I believe you have my stapler.",
+    "title": "Office Space",
+    "year": 1999,
+    "vibe": "Workplace cult",
+    "genres": [
+      "Comedy"
+    ]
+  },
+  {
+    "id": 118,
+    "quote": "That would be great.",
+    "title": "Office Space",
+    "year": 1999,
+    "vibe": "Workplace cult",
+    "genres": [
+      "Comedy"
+    ]
+  },
+  {
+    "id": 119,
+    "quote": "You are who you choose to be.",
+    "title": "The Iron Giant",
+    "year": 1999,
+    "vibe": "Robot heart",
+    "genres": [
+      "Animation"
+    ]
+  },
+  {
+    "id": 120,
+    "quote": "Superman.",
+    "title": "The Iron Giant",
+    "year": 1999,
+    "vibe": "Robot heart",
+    "genres": [
+      "Animation"
+    ]
+  },
+  {
+    "id": 121,
+    "quote": "Little things used to mean so much to Shelly.",
+    "title": "The Crow",
+    "year": 1994,
+    "vibe": "Goth tragedy",
+    "genres": [
+      "Fantasy"
+    ]
+  },
+  {
+    "id": 122,
+    "quote": "Careful, man, there's a beverage here!",
+    "title": "The Big Lebowski",
+    "year": 1998,
+    "vibe": "Bowling noir",
+    "genres": [
+      "Comedy"
+    ]
+  },
+  {
+    "id": 123,
+    "quote": "This aggression will not stand, man.",
+    "title": "The Big Lebowski",
+    "year": 1998,
+    "vibe": "Bowling noir",
+    "genres": [
+      "Comedy"
+    ]
+  },
+  {
+    "id": 124,
+    "quote": "I\u2019m very sorry for your loss.",
+    "title": "The Royal Tenenbaums",
+    "year": 2001,
+    "vibe": "Eccentric family",
+    "genres": [
+      "Comedy",
+      "Drama"
+    ]
+  },
+  {
+    "id": 125,
+    "quote": "I\u2019ve had a rough year, Dad.",
+    "title": "The Royal Tenenbaums",
+    "year": 2001,
+    "vibe": "Eccentric family",
+    "genres": [
+      "Comedy",
+      "Drama"
+    ]
+  },
+  {
+    "id": 126,
+    "quote": "I saved Latin. What did you ever do?",
+    "title": "Rushmore",
+    "year": 1998,
+    "vibe": "Overachiever oddball",
+    "genres": [
+      "Comedy"
+    ]
+  },
+  {
+    "id": 127,
+    "quote": "She\u2019s my Rushmore.",
+    "title": "Rushmore",
+    "year": 1998,
+    "vibe": "Overachiever oddball",
+    "genres": [
+      "Comedy"
+    ]
+  },
+  {
+    "id": 128,
+    "quote": "You\u2019re complicated.",
+    "title": "Bottle Rocket",
+    "year": 1996,
+    "vibe": "Small-time crime",
+    "genres": [
+      "Comedy"
+    ]
+  },
+  {
+    "id": 129,
+    "quote": "We\u2019re not criminals, we\u2019re gangsters.",
+    "title": "Bottle Rocket",
+    "year": 1996,
+    "vibe": "Small-time crime",
+    "genres": [
+      "Comedy"
+    ]
+  },
+  {
+    "id": 130,
+    "quote": "This is an adventure.",
+    "title": "The Life Aquatic with Steve Zissou",
+    "year": 2004,
+    "vibe": "Ocean melancholy",
+    "genres": [
+      "Comedy"
+    ]
+  },
+  {
+    "id": 131,
+    "quote": "I wonder if it remembers me.",
+    "title": "The Life Aquatic with Steve Zissou",
+    "year": 2004,
+    "vibe": "Ocean melancholy",
+    "genres": [
+      "Comedy"
+    ]
+  },
+  {
+    "id": 132,
+    "quote": "Son of a bitch, I'm sick of these dolphins.",
+    "title": "The Life Aquatic with Steve Zissou",
+    "year": 2004,
+    "vibe": "Ocean melancholy",
+    "genres": [
+      "Comedy"
+    ]
+  },
+  {
+    "id": 133,
+    "quote": "Obviously you\u2019re not a golfer.",
+    "title": "The Big Lebowski",
+    "year": 1998,
+    "vibe": "Cult bowling",
+    "genres": [
+      "Comedy"
+    ]
+  },
+  {
+    "id": 134,
+    "quote": "The rug really tied the room together.",
+    "title": "The Big Lebowski",
+    "year": 1998,
+    "vibe": "Cult bowling",
+    "genres": [
+      "Comedy"
+    ]
+  },
+  {
+    "id": 135,
+    "quote": "Everyone has the right to make an ass out of themselves.",
+    "title": "Harold and Maude",
+    "year": 1971,
+    "vibe": "Death and love",
+    "genres": [
+      "Comedy",
+      "Drama"
+    ]
+  },
+  {
+    "id": 136,
+    "quote": "Go and love some more.",
+    "title": "Harold and Maude",
+    "year": 1971,
+    "vibe": "Death and love",
+    "genres": [
+      "Comedy",
+      "Drama"
+    ]
+  },
+  {
+    "id": 137,
+    "quote": "Mrs. Robinson, you\u2019re trying to seduce me.",
+    "title": "The Graduate",
+    "year": 1967,
+    "vibe": "Alienated youth",
+    "genres": [
+      "Drama"
+    ]
+  },
+  {
+    "id": 138,
+    "quote": "Plastics.",
+    "title": "The Graduate",
+    "year": 1967,
+    "vibe": "Alienated youth",
+    "genres": [
+      "Drama"
+    ]
+  },
+  {
+    "id": 139,
+    "quote": "You talkin\u2019 to me?",
+    "title": "Taxi Driver",
+    "year": 1976,
+    "vibe": "Urban isolation",
+    "genres": [
+      "Drama"
+    ]
+  },
+  {
+    "id": 140,
+    "quote": "Someday a real rain will come.",
+    "title": "Taxi Driver",
+    "year": 1976,
+    "vibe": "Urban isolation",
+    "genres": [
+      "Drama"
+    ]
+  },
+  {
+    "id": 141,
+    "quote": "Viddy well, little brother.",
+    "title": "A Clockwork Orange",
+    "year": 1971,
+    "vibe": "Ultraviolence satire",
+    "genres": [
+      "Sci-Fi"
+    ]
+  },
+  {
+    "id": 142,
+    "quote": "I was cured, all right.",
+    "title": "A Clockwork Orange",
+    "year": 1971,
+    "vibe": "Ultraviolence satire",
+    "genres": [
+      "Sci-Fi"
+    ]
+  },
+  {
+    "id": 143,
+    "quote": "Only an asshole gets killed over a car.",
+    "title": "Repo Man",
+    "year": 1984,
+    "vibe": "Punk weird",
+    "genres": [
+      "Sci-Fi"
+    ]
+  },
+  {
+    "id": 144,
+    "quote": "This is not 'Nam. This is bowling. There are rules.",
+    "title": "The Big Lebowski",
+    "year": 1998,
+    "vibe": "Cult classic",
+    "genres": [
+      "Comedy"
+    ]
+  },
+  {
+    "id": 145,
+    "quote": "Smokey, this is not 'Nam.",
+    "title": "The Big Lebowski",
+    "year": 1998,
+    "vibe": "Cult classic",
+    "genres": [
+      "Comedy"
+    ]
+  },
+  {
+    "id": 146,
+    "quote": "I'm disgusted and repulsed and I can't look away.",
+    "title": "Clerks II",
+    "year": 2006,
+    "vibe": "Slacker sequel",
+    "genres": [
+      "Comedy"
+    ]
+  },
+  {
+    "id": 147,
+    "quote": "I'm not even supposed to be here today\u2026 again.",
+    "title": "Clerks II",
+    "year": 2006,
+    "vibe": "Slacker sequel",
+    "genres": [
+      "Comedy"
+    ]
+  },
+  {
+    "id": 148,
+    "quote": "Snootchie bootchies.",
+    "title": "Jay and Silent Bob Strike Back",
+    "year": 2001,
+    "vibe": "Meta fan-service",
+    "genres": [
+      "Comedy"
+    ]
+  },
+  {
+    "id": 149,
+    "quote": "I am the click commander.",
+    "title": "Jay and Silent Bob Strike Back",
+    "year": 2001,
+    "vibe": "Meta fan-service",
+    "genres": [
+      "Comedy"
+    ]
+  },
+  {
+    "id": 150,
+    "quote": "You people. If there isn\u2019t a movie about it, it\u2019s not worth knowing.",
+    "title": "Dogma",
+    "year": 1999,
+    "vibe": "Religious satire",
+    "genres": [
+      "Fantasy",
+      "Comedy"
+    ]
+  },
+  {
+    "id": 151,
+    "quote": "I think God is dead.",
+    "title": "Dogma",
+    "year": 1999,
+    "vibe": "Religious satire",
+    "genres": [
+      "Fantasy",
+      "Comedy"
+    ]
+  },
+  {
+    "id": 152,
+    "quote": "The greatest trick the Devil ever pulled was convincing the world he didn't exist.",
+    "title": "The Usual Suspects",
+    "year": 1995,
+    "vibe": "Twist mystery",
+    "genres": [
+      "Crime"
+    ]
+  },
+  {
+    "id": 153,
+    "quote": "And like that\u2026 he's gone.",
+    "title": "The Usual Suspects",
+    "year": 1995,
+    "vibe": "Twist mystery",
+    "genres": [
+      "Crime"
+    ]
+  },
+  {
+    "id": 154,
+    "quote": "What's in the box?",
+    "title": "Se7en",
+    "year": 1995,
+    "vibe": "Serial killer noir",
+    "genres": [
+      "Thriller"
+    ]
+  },
+  {
+    "id": 155,
+    "quote": "Ernest Hemingway once wrote...",
+    "title": "Se7en",
+    "year": 1995,
+    "vibe": "Serial killer noir",
+    "genres": [
+      "Thriller"
+    ]
+  },
+  {
+    "id": 156,
+    "quote": "I ate his liver with some fava beans and a nice Chianti.",
+    "title": "The Silence of the Lambs",
+    "year": 1991,
+    "vibe": "Psychological horror",
+    "genres": [
+      "Thriller"
+    ]
+  },
+  {
+    "id": 157,
+    "quote": "Quid pro quo.",
+    "title": "The Silence of the Lambs",
+    "year": 1991,
+    "vibe": "Psychological horror",
+    "genres": [
+      "Thriller"
+    ]
+  },
+  {
+    "id": 158,
+    "quote": "I'll be back.",
+    "title": "The Terminator",
+    "year": 1984,
+    "vibe": "Time-travel action",
+    "genres": [
+      "Sci-Fi"
+    ]
+  },
+  {
+    "id": 159,
+    "quote": "Come with me if you want to live.",
+    "title": "The Terminator",
+    "year": 1984,
+    "vibe": "Time-travel action",
+    "genres": [
+      "Sci-Fi"
+    ]
+  },
+  {
+    "id": 160,
+    "quote": "Hasta la vista, baby.",
+    "title": "Terminator 2: Judgment Day",
+    "year": 1991,
+    "vibe": "Blockbuster sequel",
+    "genres": [
+      "Sci-Fi"
+    ]
+  },
+  {
+    "id": 161,
+    "quote": "No fate but what we make.",
+    "title": "Terminator 2: Judgment Day",
+    "year": 1991,
+    "vibe": "Blockbuster sequel",
+    "genres": [
+      "Sci-Fi"
+    ]
+  },
+  {
+    "id": 162,
+    "quote": "Game over, man! Game over!",
+    "title": "Aliens",
+    "year": 1986,
+    "vibe": "War in space",
+    "genres": [
+      "Sci-Fi",
+      "Action"
+    ]
+  },
+  {
+    "id": 163,
+    "quote": "Get away from her, you bitch!",
+    "title": "Aliens",
+    "year": 1986,
+    "vibe": "War in space",
+    "genres": [
+      "Sci-Fi",
+      "Action"
+    ]
+  },
+  {
+    "id": 164,
+    "quote": "In space no one can hear you scream.",
+    "title": "Alien",
+    "year": 1979,
+    "vibe": "Haunted house in space",
+    "genres": [
+      "Sci-Fi",
+      "Horror"
+    ]
+  },
+  {
+    "id": 165,
+    "quote": "I can't lie to you about your chances, but\u2026 you have my sympathies.",
+    "title": "Alien",
+    "year": 1979,
+    "vibe": "Haunted house in space",
+    "genres": [
+      "Sci-Fi",
+      "Horror"
+    ]
+  },
+  {
+    "id": 166,
+    "quote": "If it bleeds, we can kill it.",
+    "title": "Predator",
+    "year": 1987,
+    "vibe": "Jungle hunt",
+    "genres": [
+      "Action",
+      "Sci-Fi"
+    ]
+  },
+  {
+    "id": 167,
+    "quote": "Get to the chopper!",
+    "title": "Predator",
+    "year": 1987,
+    "vibe": "Jungle hunt",
+    "genres": [
+      "Action",
+      "Sci-Fi"
+    ]
+  },
+  {
+    "id": 168,
+    "quote": "Dead or alive, you're coming with me.",
+    "title": "Robocop",
+    "year": 1987,
+    "vibe": "Corporate dystopia",
+    "genres": [
+      "Sci-Fi"
+    ]
+  },
+  {
+    "id": 169,
+    "quote": "I'd buy that for a dollar!",
+    "title": "Robocop",
+    "year": 1987,
+    "vibe": "Corporate dystopia",
+    "genres": [
+      "Sci-Fi"
+    ]
+  },
+  {
+    "id": 170,
+    "quote": "Get your ass to Mars.",
+    "title": "Total Recall",
+    "year": 1990,
+    "vibe": "Memory trip",
+    "genres": [
+      "Sci-Fi"
+    ]
+  },
+  {
+    "id": 171,
+    "quote": "Consider that a divorce.",
+    "title": "Total Recall",
+    "year": 1990,
+    "vibe": "Memory trip",
+    "genres": [
+      "Sci-Fi"
+    ]
+  },
+  {
+    "id": 172,
+    "quote": "I'm doing my part.",
+    "title": "Starship Troopers",
+    "year": 1997,
+    "vibe": "Fascist satire",
+    "genres": [
+      "Sci-Fi"
+    ]
+  },
+  {
+    "id": 173,
+    "quote": "Would you like to know more?",
+    "title": "Starship Troopers",
+    "year": 1997,
+    "vibe": "Fascist satire",
+    "genres": [
+      "Sci-Fi"
+    ]
+  },
+  {
+    "id": 174,
+    "quote": "There is no spoon.",
+    "title": "The Matrix",
+    "year": 1999,
+    "vibe": "Reality glitch",
+    "genres": [
+      "Sci-Fi"
+    ]
+  },
+  {
+    "id": 175,
+    "quote": "I know kung fu.",
+    "title": "The Matrix",
+    "year": 1999,
+    "vibe": "Reality glitch",
+    "genres": [
+      "Sci-Fi"
+    ]
+  },
+  {
+    "id": 176,
+    "quote": "This is what happens when you fuck a stranger in the ass!",
+    "title": "The Big Lebowski",
+    "year": 1998,
+    "vibe": "Cult bowling noir",
+    "genres": [
+      "Comedy"
+    ]
+  },
+  {
+    "id": 177,
+    "quote": "I\u2019m the Dude, so that\u2019s what you call me.",
+    "title": "The Big Lebowski",
+    "year": 1998,
+    "vibe": "Cult bowling noir",
+    "genres": [
+      "Comedy"
+    ]
+  },
+  {
+    "id": 178,
+    "quote": "Good morning, and in case I don't see ya, good afternoon, good evening, and good night.",
+    "title": "The Truman Show",
+    "year": 1998,
+    "vibe": "Reality TV prophecy",
+    "genres": [
+      "Drama"
+    ]
+  },
+  {
+    "id": 179,
+    "quote": "You never had a camera in my head.",
+    "title": "The Truman Show",
+    "year": 1998,
+    "vibe": "Reality TV prophecy",
+    "genres": [
+      "Drama"
+    ]
+  },
+  {
+    "id": 180,
+    "quote": "Meet me in Montauk.",
+    "title": "Eternal Sunshine of the Spotless Mind",
+    "year": 2004,
+    "vibe": "Memory romance",
+    "genres": [
+      "Drama"
+    ]
+  },
+  {
+    "id": 181,
+    "quote": "Blessed are the forgetful.",
+    "title": "Eternal Sunshine of the Spotless Mind",
+    "year": 2004,
+    "vibe": "Memory romance",
+    "genres": [
+      "Drama"
+    ]
+  },
+  {
+    "id": 182,
+    "quote": "Let's never come here again because it will never be as much fun.",
+    "title": "Lost in Translation",
+    "year": 2003,
+    "vibe": "Quiet dislocation",
+    "genres": [
+      "Drama"
+    ]
+  },
+  {
+    "id": 183,
+    "quote": "The more you know who you are, and what you want, the less you let things upset you.",
+    "title": "Lost in Translation",
+    "year": 2003,
+    "vibe": "Quiet dislocation",
+    "genres": [
+      "Drama"
+    ]
+  },
+  {
+    "id": 184,
+    "quote": "This is the girl.",
+    "title": "Mulholland Drive",
+    "year": 2001,
+    "vibe": "Dream noir",
+    "genres": [
+      "Thriller"
+    ]
+  },
+  {
+    "id": 185,
+    "quote": "Silencio.",
+    "title": "Mulholland Drive",
+    "year": 2001,
+    "vibe": "Dream noir",
+    "genres": [
+      "Thriller"
+    ]
+  },
+  {
+    "id": 186,
+    "quote": "Heineken? Fuck that shit! Pabst Blue Ribbon!",
+    "title": "Blue Velvet",
+    "year": 1986,
+    "vibe": "Suburban nightmare",
+    "genres": [
+      "Thriller"
+    ]
+  },
+  {
+    "id": 187,
+    "quote": "It's a strange world.",
+    "title": "Blue Velvet",
+    "year": 1986,
+    "vibe": "Suburban nightmare",
+    "genres": [
+      "Thriller"
+    ]
+  },
+  {
+    "id": 188,
+    "quote": "Are you watching closely?",
+    "title": "The Prestige",
+    "year": 2006,
+    "vibe": "Obsession magic",
+    "genres": [
+      "Drama"
+    ]
+  },
+  {
+    "id": 189,
+    "quote": "The secret impresses no one.",
+    "title": "The Prestige",
+    "year": 2006,
+    "vibe": "Obsession magic",
+    "genres": [
+      "Drama"
+    ]
+  },
+  {
+    "id": 190,
+    "quote": "Maybe that's what hell is: the entire rest of eternity spent in fucking Bruges.",
+    "title": "In Bruges",
+    "year": 2008,
+    "vibe": "Guilt tourism",
+    "genres": [
+      "Comedy",
+      "Crime"
+    ]
+  },
+  {
+    "id": 191,
+    "quote": "It's a fairytale town.",
+    "title": "In Bruges",
+    "year": 2008,
+    "vibe": "Guilt tourism",
+    "genres": [
+      "Comedy",
+      "Crime"
+    ]
+  },
+  {
+    "id": 192,
+    "quote": "Do you like dags?",
+    "title": "Snatch",
+    "year": 2000,
+    "vibe": "Fast-talking heist",
+    "genres": [
+      "Crime"
+    ]
+  },
+  {
+    "id": 193,
+    "quote": "Never underestimate the predictability of stupidity.",
+    "title": "Snatch",
+    "year": 2000,
+    "vibe": "Fast-talking heist",
+    "genres": [
+      "Crime"
+    ]
+  },
+  {
+    "id": 194,
+    "quote": "It's a deal, it's a steal.",
+    "title": "Lock, Stock and Two Smoking Barrels",
+    "year": 1998,
+    "vibe": "British crime caper",
+    "genres": [
+      "Crime"
+    ]
+  },
+  {
+    "id": 195,
+    "quote": "If the milk turns out to be sour, I ain't the kind of pussy to drink it.",
+    "title": "Lock, Stock and Two Smoking Barrels",
+    "year": 1998,
+    "vibe": "British crime caper",
+    "genres": [
+      "Crime"
+    ]
+  },
+  {
+    "id": 196,
+    "quote": "So, what would you little maniacs like to do first?",
+    "title": "Weird Science",
+    "year": 1985,
+    "vibe": "Teen wish-fulfillment chaos",
+    "genres": [
+      "Comedy",
+      "Sci-Fi"
+    ]
+  },
+  {
+    "id": 197,
+    "quote": "She's alive! Alive!",
+    "title": "Weird Science",
+    "year": 1985,
+    "vibe": "Teen wish-fulfillment chaos",
+    "genres": [
+      "Comedy",
+      "Sci-Fi"
+    ]
+  },
+  {
+    "id": 198,
+    "quote": "Aloha, Mr. Hand.",
+    "title": "Fast Times at Ridgemont High",
+    "year": 1982,
+    "vibe": "Mall-era teen drift",
+    "genres": [
+      "Comedy"
+    ]
+  },
+  {
+    "id": 199,
+    "quote": "All I need are some tasty waves.",
+    "title": "Fast Times at Ridgemont High",
+    "year": 1982,
+    "vibe": "Mall-era teen drift",
+    "genres": [
+      "Comedy"
+    ]
+  },
+  {
+    "id": 200,
+    "quote": "What's happenin', hot stuff?",
+    "title": "Sixteen Candles",
+    "year": 1984,
+    "vibe": "Awkward teen yearning",
+    "genres": [
+      "Comedy",
+      "Romance"
+    ]
+  },
+  {
+    "id": 201,
+    "quote": "I can't believe I gave my panties to a geek.",
+    "title": "Sixteen Candles",
+    "year": 1984,
+    "vibe": "Awkward teen yearning",
+    "genres": [
+      "Comedy",
+      "Romance"
+    ]
+  },
+  {
+    "id": 202,
+    "quote": "I was pondering the immortal words of Socrates.",
+    "title": "Real Genius",
+    "year": 1985,
+    "vibe": "Nerd prank brilliance",
+    "genres": [
+      "Comedy",
+      "Sci-Fi"
+    ]
+  },
+  {
+    "id": 203,
+    "quote": "Kent, this is God.",
+    "title": "Real Genius",
+    "year": 1985,
+    "vibe": "Nerd prank brilliance",
+    "genres": [
+      "Comedy",
+      "Sci-Fi"
+    ]
+  },
+  {
+    "id": 204,
+    "quote": "I want my two dollars!",
+    "title": "Better Off Dead",
+    "year": 1985,
+    "vibe": "Surreal teen heartbreak",
+    "genres": [
+      "Comedy"
+    ]
+  },
+  {
+    "id": 205,
+    "quote": "Go that way, really fast.",
+    "title": "Better Off Dead",
+    "year": 1985,
+    "vibe": "Surreal teen heartbreak",
+    "genres": [
+      "Comedy"
+    ]
+  },
+  {
+    "id": 206,
+    "quote": "I gave her my heart, she gave me a pen.",
+    "title": "Say Anything...",
+    "year": 1989,
+    "vibe": "Sincere boombox devotion",
+    "genres": [
+      "Romance",
+      "Drama"
+    ]
+  },
+  {
+    "id": 207,
+    "quote": "Kickboxing. Sport of the future.",
+    "title": "Say Anything...",
+    "year": 1989,
+    "vibe": "Sincere boombox devotion",
+    "genres": [
+      "Romance",
+      "Drama"
+    ]
+  },
+  {
+    "id": 208,
+    "quote": "I know you are, but what am I?",
+    "title": "Pee-wee's Big Adventure",
+    "year": 1985,
+    "vibe": "Childlike surreal road-trip",
+    "genres": [
+      "Comedy",
+      "Adventure"
+    ]
+  },
+  {
+    "id": 209,
+    "quote": "There's no basement at the Alamo.",
+    "title": "Pee-wee's Big Adventure",
+    "year": 1985,
+    "vibe": "Childlike surreal road-trip",
+    "genres": [
+      "Comedy",
+      "Adventure"
+    ]
+  },
+  {
+    "id": 210,
+    "quote": "Son, you got a panty on your head.",
+    "title": "Raising Arizona",
+    "year": 1987,
+    "vibe": "Desert screwball crime",
+    "genres": [
+      "Comedy",
+      "Crime"
+    ]
+  },
+  {
+    "id": 211,
+    "quote": "Sometimes it's a hard world for small things.",
+    "title": "Raising Arizona",
+    "year": 1987,
+    "vibe": "Desert screwball crime",
+    "genres": [
+      "Comedy",
+      "Crime"
+    ]
+  },
+  {
+    "id": 212,
+    "quote": "There go the goddamn brownies.",
+    "title": "The 'Burbs",
+    "year": 1989,
+    "vibe": "Suburban paranoia circus",
+    "genres": [
+      "Comedy",
+      "Horror"
+    ]
+  },
+  {
+    "id": 213,
+    "quote": "Sardine?",
+    "title": "The 'Burbs",
+    "year": 1989,
+    "vibe": "Suburban paranoia circus",
+    "genres": [
+      "Comedy",
+      "Horror"
+    ]
+  },
+  {
+    "id": 214,
+    "quote": "Don't fuck with the babysitter.",
+    "title": "Adventures in Babysitting",
+    "year": 1987,
+    "vibe": "Babysitter night odyssey",
+    "genres": [
+      "Comedy",
+      "Adventure"
+    ]
+  },
+  {
+    "id": 215,
+    "quote": "Nobody leaves this place without singing the blues.",
+    "title": "Adventures in Babysitting",
+    "year": 1987,
+    "vibe": "Babysitter night odyssey",
+    "genres": [
+      "Comedy",
+      "Adventure"
+    ]
+  },
+  {
+    "id": 216,
+    "quote": "There can be only one.",
+    "title": "Highlander",
+    "year": 1986,
+    "vibe": "Immortal sword opera",
+    "genres": [
+      "Fantasy",
+      "Action"
+    ]
+  },
+  {
+    "id": 217,
+    "quote": "Better to burn out than fade away.",
+    "title": "Highlander",
+    "year": 1986,
+    "vibe": "Immortal sword opera",
+    "genres": [
+      "Fantasy",
+      "Action"
+    ]
+  },
+  {
+    "id": 218,
+    "quote": "I'll be back.",
+    "title": "The Running Man",
+    "year": 1987,
+    "vibe": "Game-show dystopia",
+    "genres": [
+      "Action",
+      "Sci-Fi"
+    ]
+  },
+  {
+    "id": 219,
+    "quote": "Only in a rerun.",
+    "title": "The Running Man",
+    "year": 1987,
+    "vibe": "Game-show dystopia",
+    "genres": [
+      "Action",
+      "Sci-Fi"
+    ]
+  },
+  {
+    "id": 220,
+    "quote": "We killed that motherhumper!",
+    "title": "Tremors",
+    "year": 1990,
+    "vibe": "Desert monster blue-collar",
+    "genres": [
+      "Horror",
+      "Comedy"
+    ]
+  },
+  {
+    "id": 221,
+    "quote": "Broke into the wrong goddamn rec room.",
+    "title": "Tremors",
+    "year": 1990,
+    "vibe": "Desert monster blue-collar",
+    "genres": [
+      "Horror",
+      "Comedy"
+    ]
+  },
+  {
+    "id": 222,
+    "quote": "Alright, alright, alright.",
+    "title": "Dazed and Confused",
+    "year": 1993,
+    "vibe": "Last-day-of-school haze",
+    "genres": [
+      "Comedy"
+    ]
+  },
+  {
+    "id": 223,
+    "quote": "It'd be a lot cooler if you did.",
+    "title": "Dazed and Confused",
+    "year": 1993,
+    "vibe": "Last-day-of-school haze",
+    "genres": [
+      "Comedy"
+    ]
+  },
+  {
+    "id": 224,
+    "quote": "Bye, Felicia.",
+    "title": "Friday",
+    "year": 1995,
+    "vibe": "Porch-life neighborhood comedy",
+    "genres": [
+      "Comedy"
+    ]
+  },
+  {
+    "id": 225,
+    "quote": "You got knocked the fuck out!",
+    "title": "Friday",
+    "year": 1995,
+    "vibe": "Porch-life neighborhood comedy",
+    "genres": [
+      "Comedy"
+    ]
+  },
+  {
+    "id": 226,
+    "quote": "Party on, Wayne.",
+    "title": "Wayne's World",
+    "year": 1992,
+    "vibe": "Basement public-access rock",
+    "genres": [
+      "Comedy",
+      "Music"
+    ]
+  },
+  {
+    "id": 227,
+    "quote": "We're not worthy!",
+    "title": "Wayne's World",
+    "year": 1992,
+    "vibe": "Basement public-access rock",
+    "genres": [
+      "Comedy",
+      "Music"
+    ]
+  },
+  {
+    "id": 228,
+    "quote": "Fat guy in a little coat.",
+    "title": "Tommy Boy",
+    "year": 1995,
+    "vibe": "Big-hearted disaster sales",
+    "genres": [
+      "Comedy"
+    ]
+  },
+  {
+    "id": 229,
+    "quote": "Holy schnikes!",
+    "title": "Tommy Boy",
+    "year": 1995,
+    "vibe": "Big-hearted disaster sales",
+    "genres": [
+      "Comedy"
+    ]
+  },
+  {
+    "id": 230,
+    "quote": "So you're telling me there's a chance.",
+    "title": "Dumb and Dumber",
+    "year": 1994,
+    "vibe": "Weaponized stupidity",
+    "genres": [
+      "Comedy"
+    ]
+  },
+  {
+    "id": 231,
+    "quote": "We got no food, we got no jobs.",
+    "title": "Dumb and Dumber",
+    "year": 1994,
+    "vibe": "Weaponized stupidity",
+    "genres": [
+      "Comedy"
+    ]
+  },
+  {
+    "id": 232,
+    "quote": "The password is nipple.",
+    "title": "The Cable Guy",
+    "year": 1996,
+    "vibe": "Lonely-media nightmare comedy",
+    "genres": [
+      "Dark Comedy"
+    ]
+  },
+  {
+    "id": 233,
+    "quote": "Somebody has to kill the babysitter.",
+    "title": "The Cable Guy",
+    "year": 1996,
+    "vibe": "Lonely-media nightmare comedy",
+    "genres": [
+      "Dark Comedy"
+    ]
+  },
+  {
+    "id": 234,
+    "quote": "Damn the man, save the Empire!",
+    "title": "Empire Records",
+    "year": 1995,
+    "vibe": "Record-store rebellion",
+    "genres": [
+      "Comedy",
+      "Drama"
+    ]
+  },
+  {
+    "id": 235,
+    "quote": "What's with today today?",
+    "title": "Empire Records",
+    "year": 1995,
+    "vibe": "Record-store rebellion",
+    "genres": [
+      "Comedy",
+      "Drama"
+    ]
+  },
+  {
+    "id": 236,
+    "quote": "We are the weirdos, mister.",
+    "title": "The Craft",
+    "year": 1996,
+    "vibe": "Teen witch revenge",
+    "genres": [
+      "Horror",
+      "Fantasy"
+    ]
+  },
+  {
+    "id": 237,
+    "quote": "Now is the time. This is the hour.",
+    "title": "The Craft",
+    "year": 1996,
+    "vibe": "Teen witch revenge",
+    "genres": [
+      "Horror",
+      "Fantasy"
+    ]
+  },
+  {
+    "id": 238,
+    "quote": "What's your favorite scary movie?",
+    "title": "Scream",
+    "year": 1996,
+    "vibe": "Meta-slasher resurrection",
+    "genres": [
+      "Horror",
+      "Comedy"
+    ]
+  },
+  {
+    "id": 239,
+    "quote": "Movies don't create psychos.",
+    "title": "Scream",
+    "year": 1996,
+    "vibe": "Meta-slasher resurrection",
+    "genres": [
+      "Horror",
+      "Comedy"
+    ]
+  },
+  {
+    "id": 240,
+    "quote": "Hey, O'Connell! Looks like I've got all the horses!",
+    "title": "The Mummy",
+    "year": 1999,
+    "vibe": "Pulp adventure spectacle",
+    "genres": [
+      "Adventure",
+      "Fantasy"
+    ]
+  },
+  {
+    "id": 241,
+    "quote": "Death is only the beginning.",
+    "title": "The Mummy",
+    "year": 1999,
+    "vibe": "Pulp adventure spectacle",
+    "genres": [
+      "Adventure",
+      "Fantasy"
+    ]
+  },
+  {
+    "id": 242,
+    "quote": "I am a star. I'm a star.",
+    "title": "Boogie Nights",
+    "year": 1997,
+    "vibe": "Disco-era ambition spiral",
+    "genres": [
+      "Drama",
+      "Comedy"
+    ]
+  },
+  {
+    "id": 243,
+    "quote": "Everyone is blessed with one special thing.",
+    "title": "Boogie Nights",
+    "year": 1997,
+    "vibe": "Disco-era ambition spiral",
+    "genres": [
+      "Drama",
+      "Comedy"
+    ]
+  },
+  {
+    "id": 244,
+    "quote": "Malkovich, Malkovich?",
+    "title": "Being John Malkovich",
+    "year": 1999,
+    "vibe": "Portal-to-celebrity absurdism",
+    "genres": [
+      "Comedy",
+      "Fantasy"
+    ]
+  },
+  {
+    "id": 245,
+    "quote": "It's my head, Schwartz.",
+    "title": "Being John Malkovich",
+    "year": 1999,
+    "vibe": "Portal-to-celebrity absurdism",
+    "genres": [
+      "Comedy",
+      "Fantasy"
+    ]
+  },
+  {
+    "id": 246,
+    "quote": "We thought you was a toad.",
+    "title": "O Brother, Where Art Thou?",
+    "year": 2000,
+    "vibe": "Dustbowl myth comedy",
+    "genres": [
+      "Comedy",
+      "Adventure"
+    ]
+  },
+  {
+    "id": 247,
+    "quote": "I'm a Dapper Dan man.",
+    "title": "O Brother, Where Art Thou?",
+    "year": 2000,
+    "vibe": "Dustbowl myth comedy",
+    "genres": [
+      "Comedy",
+      "Adventure"
+    ]
+  },
+  {
+    "id": 248,
+    "quote": "Littering and...",
+    "title": "Super Troopers",
+    "year": 2001,
+    "vibe": "Highway patrol absurdity",
+    "genres": [
+      "Comedy"
+    ]
+  },
+  {
+    "id": 249,
+    "quote": "Who wants a mustache ride?",
+    "title": "Super Troopers",
+    "year": 2001,
+    "vibe": "Highway patrol absurdity",
+    "genres": [
+      "Comedy"
+    ]
+  },
+  {
+    "id": 250,
+    "quote": "What is this? A center for ants?",
+    "title": "Zoolander",
+    "year": 2001,
+    "vibe": "Fashion-world stupidity ballet",
+    "genres": [
+      "Comedy"
+    ]
+  },
+  {
+    "id": 251,
+    "quote": "Blue Steel.",
+    "title": "Zoolander",
+    "year": 2001,
+    "vibe": "Fashion-world stupidity ballet",
+    "genres": [
+      "Comedy"
+    ]
+  },
+  {
+    "id": 252,
+    "quote": "You taste like a burger.",
+    "title": "Wet Hot American Summer",
+    "year": 2001,
+    "vibe": "Camp-movie parody delirium",
+    "genres": [
+      "Comedy"
+    ]
+  },
+  {
+    "id": 253,
+    "quote": "I'm gonna go fondle my sweaters.",
+    "title": "Wet Hot American Summer",
+    "year": 2001,
+    "vibe": "Camp-movie parody delirium",
+    "genres": [
+      "Comedy"
+    ]
+  },
+  {
+    "id": 254,
+    "quote": "Stay classy, San Diego.",
+    "title": "Anchorman: The Legend of Ron Burgundy",
+    "year": 2004,
+    "vibe": "Newsroom ego circus",
+    "genres": [
+      "Comedy"
+    ]
+  },
+  {
+    "id": 255,
+    "quote": "I'm kind of a big deal.",
+    "title": "Anchorman: The Legend of Ron Burgundy",
+    "year": 2004,
+    "vibe": "Newsroom ego circus",
+    "genres": [
+      "Comedy"
+    ]
+  },
+  {
+    "id": 256,
+    "quote": "I am McLovin.",
+    "title": "Superbad",
+    "year": 2007,
+    "vibe": "Crude friendship panic",
+    "genres": [
+      "Comedy"
+    ]
+  },
+  {
+    "id": 257,
+    "quote": "Prepare to be fucked by the long dick of the law.",
+    "title": "Superbad",
+    "year": 2007,
+    "vibe": "Crude friendship panic",
+    "genres": [
+      "Comedy"
+    ]
+  },
+  {
+    "id": 258,
+    "quote": "Did we just become best friends?",
+    "title": "Step Brothers",
+    "year": 2008,
+    "vibe": "Middle-aged manchild opera",
+    "genres": [
+      "Comedy"
+    ]
+  },
+  {
+    "id": 259,
+    "quote": "Boats and hoes.",
+    "title": "Step Brothers",
+    "year": 2008,
+    "vibe": "Middle-aged manchild opera",
+    "genres": [
+      "Comedy"
+    ]
+  },
+  {
+    "id": 260,
+    "quote": "If you ain't first, you're last.",
+    "title": "Talladega Nights: The Ballad of Ricky Bobby",
+    "year": 2006,
+    "vibe": "NASCAR ego cartoon",
+    "genres": [
+      "Comedy",
+      "Sports"
+    ]
+  },
+  {
+    "id": 261,
+    "quote": "Shake and bake.",
+    "title": "Talladega Nights: The Ballad of Ricky Bobby",
+    "year": 2006,
+    "vibe": "NASCAR ego cartoon",
+    "genres": [
+      "Comedy",
+      "Sports"
+    ]
+  },
+  {
+    "id": 262,
+    "quote": "You're tacky and I hate you.",
+    "title": "School of Rock",
+    "year": 2003,
+    "vibe": "Rock-and-roll classroom revolt",
+    "genres": [
+      "Comedy",
+      "Music"
+    ]
+  },
+  {
+    "id": 263,
+    "quote": "One great rock show can change the world.",
+    "title": "School of Rock",
+    "year": 2003,
+    "vibe": "Rock-and-roll classroom revolt",
+    "genres": [
+      "Comedy",
+      "Music"
+    ]
+  },
+  {
+    "id": 264,
+    "quote": "That escalated quickly.",
+    "title": "The 40-Year-Old Virgin",
+    "year": 2005,
+    "vibe": "Awkward-heart comedy",
+    "genres": [
+      "Comedy",
+      "Romance"
+    ]
+  },
+  {
+    "id": 265,
+    "quote": "You're putting the pussy on a pedestal.",
+    "title": "The 40-Year-Old Virgin",
+    "year": 2005,
+    "vibe": "Awkward-heart comedy",
+    "genres": [
+      "Comedy",
+      "Romance"
+    ]
+  }
+]
